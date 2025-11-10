@@ -1,0 +1,5 @@
+{
+  "name": "Gemini File Q&A",
+  "description": "An intelligent Q&A application that allows users to upload text-based files to create a knowledge base and then ask questions about the content using the Gemini API.",
+  "requestFramePermissions": []
+}
